@@ -1,0 +1,107 @@
+body {
+  background-color: #fff7ec;
+  font-family: 'Comic Sans MS', sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 1.5rem 1rem;
+  background-color: #ffb5a7;
+  color: #fff;
+}
+
+.album-filters {
+  margin: 1.5rem 0;
+}
+
+.album-filters button {
+  background-color: #ffc9b9;
+  border: none;
+  padding: 0.6rem 1rem;
+  margin: 0 0.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.album-filters button:hover {
+  background-color: #ffa69e;
+}
+
+.track-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.track-card {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+.track-card img {
+  width: 100%;
+  border-radius: 1rem;
+  height: 150px;
+  object-fit: cover;
+}
+
+.buttons {
+  margin-top: 1rem;
+}
+
+button {
+  margin: 0.3rem;
+  padding: 0.4rem 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #f9c5d1;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fav-btn {
+  font-size: 1.4rem;
+  background-color: transparent;
+  border: none;
+  color: #333;
+  transition: transform 0.2s ease;
+}
+
+.fav-btn:hover {
+  transform: scale(1.2);
+}
+
+.fav-btn.favorited {
+  color: red;
+}
+
+audio {
+  margin-top: 2rem;
+}
+
+.playlist-section,
+.favorites-section {
+  padding: 2rem;
+  background-color: #fef3f3;
+}
+
+.playlist-section h2,
+.favorites-section h2 {
+  margin-bottom: 1rem;
+}
+
+.playlist-section ul li button,
+.favorites-section ul li button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: #ff6b6b;
+  font-size: 1rem;
+}

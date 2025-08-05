@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tara’s Music World</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Tara’s Music World</h1>
+    <p>Fun rhymes, stories & music for kids</p>
+  </header>
+
+  <div class="album-filters">
+    <button onclick="filterAlbum('all')">All</button>
+    <button onclick="filterAlbum('rhymes')">Rhymes</button>
+    <button onclick="filterAlbum('stories')">Stories</button>
+    <button onclick="filterAlbum('classical')">Classical</button>
+  </div>
+
+  <section class="track-section" id="track-list">
+    <div class="track-card" data-album="rhymes">
+      <img src="assets/images/twinkle.jpg" alt="Twinkle Twinkle" />
+      <h3>Twinkle Twinkle</h3>
+      <div class="buttons">
+        <button onclick="playAudio('audio1')">Play</button>
+        <button onclick="toggleFavorite('audio1')" class="fav-btn">⭐</button>
+        <button onclick="addToPlaylist('audio1')">➕</button>
+      </div>
+    </div>
+
+    <div class="track-card" data-album="stories">
+      <img src="assets/images/rabbit.jpg" alt="Rabbit" />
+      <h3>The Clever Rabbit</h3>
+      <div class="buttons">
+        <button onclick="playAudio('audio2')">Play</button>
+        <button onclick="toggleFavorite('audio2')" class="fav-btn">⭐</button>
+        <button onclick="addToPlaylist('audio2')">➕</button>
+      </div>
+    </div>
+
+    <div class="track-card" data-album="classical">
+      <img src="assets/images/raag.jpg" alt="Raag" />
+      <h3>Raag Malhar</h3>
+      <div class="buttons">
+        <button onclick="playAudio('audio3')">Play</button>
+        <button onclick="toggleFavorite('audio3')" class="fav-btn">⭐</button>
+        <button onclick="addToPlaylist('audio3')">➕</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="playlist-section">
+    <h2>Your Playlist</h2>
+    <ul id="playlist"></ul>
+  </section>
+
+  <section class="favorites-section">
+    <h2>Your Favorites</h2>
+    <ul id="favorites-list"></ul>
+  </section>
+
+  <audio id="audio-player" controls></audio>
+  <p id="now-playing"></p>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
